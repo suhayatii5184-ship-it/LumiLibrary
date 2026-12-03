@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430">
+<rect width="700" height="430" rx="42" fill="#FFF6F8"/>
+<circle cx="575" cy="90" r="105" fill="#F2D8E0"/>
+<circle cx="115" cy="335" r="90" fill="#EEE4F8"/>
+<rect x="150" y="78" width="285" height="255" rx="18" fill="#FFFFFF" transform="rotate(-8 150 78)"/>
+<rect x="185" y="95" width="285" height="255" rx="18" fill="#FFF" transform="rotate(8 185 95)"/>
+<rect x="245" y="105" width="210" height="225" rx="16" fill="#F7E6EC"/>
+<rect x="270" y="135" width="160" height="12" rx="6" fill="#D96C8A" opacity=".75"/>
+<rect x="270" y="165" width="120" height="10" rx="5" fill="#B9A9B4"/>
+<rect x="270" y="195" width="145" height="10" rx="5" fill="#C9BEC5"/>
+<rect x="270" y="225" width="110" height="10" rx="5" fill="#C9BEC5"/>
+<path d="M505 315 C560 278 610 300 635 348" fill="none" stroke="#D96C8A" stroke-width="14" stroke-linecap="round"/>
+<circle cx="515" cy="315" r="18" fill="#D96C8A"/>
+<text x="72" y="75" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#A14E68" letter-spacing="3">LUMILIBRARY</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560">
+<rect width="420" height="560" rx="28" fill="#FFF7ED"/>
+<circle cx="350" cy="75" r="95" fill="#C58B5C" opacity=".12"/>
+<circle cx="55" cy="500" r="110" fill="#C58B5C" opacity=".10"/>
+<rect x="38" y="38" width="344" height="484" rx="22" fill="white" opacity=".62"/>
+<rect x="38" y="38" width="14" height="484" rx="7" fill="#C58B5C"/>
+<text x="72" y="115" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C58B5C" letter-spacing="2">LUMILIBRARY</text>
+<text x="72" y="245" font-family="Georgia, serif" font-size="40" font-weight="700" fill="#302934">Atomic Habits</text>
+<text x="72" y="315" font-family="Arial, sans-serif" font-size="19" fill="#6D626B">James Clear</text>
+<path d="M72 365 H348" stroke="#C58B5C" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+<text x="72" y="410" font-family="Arial, sans-serif" font-size="15" fill="#8A7D86">KOLEKSI PILIHAN</text>
+<text x="72" y="475" font-family="Arial, sans-serif" font-size="13" fill="#9A8F96">Baca • Belajar • Bertumbuh</text>
+</svg>
