@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LumiLibrary — Sistem Informasi Perpustakaan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="authScreen" class="auth-screen">
+    <div class="auth-card">
+      <div class="auth-brand"><div class="brand-mark">L</div><div><strong>LumiLibrary</strong><span>Teknik Informatika</span></div></div>
+      <div id="authContent"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">L</div>
+      <div>
+        <strong>LumiLibrary</strong>
+        <span>Teknik Informatika</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item active" data-page="dashboard"><span>⌂</span> Dashboard</button>
+      <button class="nav-item" data-page="books"><span>▤</span> Katalog Buku</button>
+      <button class="nav-item" data-page="loans"><span>↗</span> Peminjaman</button>
+      <button class="nav-item" data-page="members"><span>♙</span> <span id="memberNavLabel">Anggota</span></button>
+      <button class="nav-item" data-page="returns"><span>↩</span> Pengembalian</button>
+      <button class="nav-item" data-page="reports"><span>◔</span> Laporan</button>
+      <button class="nav-item" data-page="notifications"><span>♡</span> Notifikasi <b id="notifBadge">0</b></button>
+      <button class="nav-item" data-page="settings"><span>⚙</span> Pengaturan</button>
+    </nav>
+
+    <div class="sidebar-card">
+      <div class="mini-icon">✦</div>
+      <strong>Ruang baca yang nyaman</strong>
+      <p>Kelola buku mata kuliah, anggota, peminjaman, dan pengembalian dengan rapi.</p>
+    </div>
+
+    <div class="profile-mini">
+      <div class="avatar">A</div>
+      <div><strong>Admin Perpustakaan</strong><small>Administrator</small></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="mobile-brand"><div class="brand-mark">L</div><strong>LumiLibrary</strong></div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <div class="top-search">
+        <span>⌕</span>
+        <input id="globalSearch" placeholder="Cari buku, penulis, kategori..." autocomplete="off">
+      </div>
+      <div class="top-actions"><span id="serverStatus" class="server-status offline">● Mode lokal</span>
+        <button class="icon-btn" data-page="notifications" title="Notifikasi">♡<span id="topNotifDot"></span></button>
+        <button class="admin-pill" onclick="logout()"><span class="avatar small" id="userAvatar">A</span><span id="userNameTop">Admin</span> · Keluar</button>
+      </div>
+    </header>
+
+    <section id="app"></section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modal"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
